@@ -17,7 +17,7 @@ Unlike other dating sites, Zodimaniac is not fond of collecting and selling pers
 * [1.2 Defining user search](https://github.com/Ramon96/project-tech/wiki/1.2-Defining-user-search)
 * [1.3 Playful user interactions](https://github.com/Ramon96/project-tech/wiki/1.3-Playful-user-interactions)
 * [1.4 Define user actions](https://github.com/Ramon96/project-tech/wiki/1.4-Define-user-actions)
-* [1.5 Job stories featured aimed](https://github.com/Ramon96/project-tech/wiki/1.5-Job-stories-featured-aimed)
+* [1.5 Aimed job story features ](https://github.com/Ramon96/project-tech/wiki/1.5-Job-stories-featured-aimed)
 * [1.6 Branding](https://github.com/Ramon96/project-tech/wiki/1.6-Branding)
 * [1.7 Sitemap](https://github.com/Ramon96/project-tech/wiki/1.7-Sitemap)
 * [1.8 Wireframes](https://github.com/Ramon96/project-tech/wiki/1.8-Wireframes)
