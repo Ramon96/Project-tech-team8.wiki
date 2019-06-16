@@ -43,5 +43,5 @@ https://www.flaticon.com/free-icon/moon_124556#term=moon&page=1&position=23
 * Sun icon
 https://www.flaticon.com/search?word=happy%20sun
 
-### Special thanks to Isabel Mik for proving for the Edit profile [wallpapers](https://github.com/Ramon96/Project-tech-team8/tree/master/public/images/themes)! 
+### Special thanks to Isabel Mik for profiding the Edit profile [wallpapers](https://github.com/Ramon96/Project-tech-team8/tree/master/public/images/themes)! 
 
