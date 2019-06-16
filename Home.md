@@ -12,18 +12,6 @@ According to [theatlantic](https://www.theatlantic.com/health/archive/2018/01/th
 ## Business model
 Unlike other dating sites, Zodimaniac is not fond of collecting and selling personal data as a personal business model. Instead we offer a premium account membership for €5,99. With this membership you will be able to see who has liked you. You will also receive notifications when the horoscope is in your favour. You will be able to un-subscribe whenever you like.
 
-## Table of content 
-* [1.1 Competitor analysis](https://github.com/Ramon96/project-tech/wiki/1.1-Competitor-analysis)
-* [1.2 Defining user search](https://github.com/Ramon96/project-tech/wiki/1.2-Defining-user-search)
-* [1.3 Playful user interactions](https://github.com/Ramon96/project-tech/wiki/1.3-Playful-user-interactions)
-* [1.4 Define user actions](https://github.com/Ramon96/project-tech/wiki/1.4-Define-user-actions)
-* [1.5 Aimed job story features ](https://github.com/Ramon96/project-tech/wiki/1.5-Job-stories-featured-aimed)
-* [1.6 Branding](https://github.com/Ramon96/project-tech/wiki/1.6-Branding)
-* [1.7 Sitemap](https://github.com/Ramon96/project-tech/wiki/1.7-Sitemap)
-* [1.8 Wireframes](https://github.com/Ramon96/project-tech/wiki/1.8-Wireframes)
-* [1.9 Requirement list](https://github.com/Ramon96/project-tech/wiki/1.9-Requirement-list)
-* [2.1 Usability test](https://github.com/Ramon96/project-tech/wiki/2.1-Usability-test)
-
 ## Sources
 * FB placeholder
 https://zerohunger.nohup.it/images/placeholder.svg
